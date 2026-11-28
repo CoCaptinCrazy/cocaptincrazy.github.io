@@ -1,0 +1,193 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+  background-color: #111318;
+  color: #c9d1d9;
+  line-height: 1.6;
+  padding: 1.5rem 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* OS Window Frame */
+.os-window {
+  width: 100%;
+  max-width: 960px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+/* Top Title Bar */
+.title-bar {
+  background: #0d1117;
+  border-bottom: 1px solid #30363d;
+  padding: 0.65rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #8b949e;
+}
+.window-dots { display: flex; gap: 0.45rem; }
+.dot { width: 12px; height: 12px; border-radius: 50%; }
+.dot.red { background: #ff5f56; }
+.dot.yellow { background: #ffbd2e; }
+.dot.green { background: #27c93f; }
+.window-title { font-weight: bold; color: #c9d1d9; }
+
+/* Directory Navigation Tabs */
+.nav-bar {
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 0.75rem;
+  gap: 0.25rem;
+}
+.nav-tab {
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  color: #8b949e;
+  font-size: 0.9rem;
+  padding: 0.7rem 1rem;
+  transition: color 0.15s, border-color 0.15s;
+}
+.nav-tab:hover { color: #e6edf3; }
+.nav-tab.active {
+  color: #58a6ff;
+  border-bottom: 2px solid #58a6ff;
+  font-weight: bold;
+}
+
+/* Main Content Area */
+.page-content { padding: 1.75rem; }
+
+.cmd-line { margin-bottom: 1rem; font-size: 0.95rem; }
+.user { color: #3fb950; font-weight: bold; }
+.path { color: #58a6ff; font-weight: bold; }
+.cmd { color: #f0f6fc; }
+
+/* Neofetch System Info Grid */
+.neofetch {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1.5rem;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.75rem;
+  align-items: center;
+}
+@media (max-width: 650px) {
+  .neofetch { grid-template-columns: 1fr; }
+}
+.ascii-logo {
+  color: #58a6ff;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  white-space: pre;
+  text-align: center;
+}
+.sys-specs p { margin-bottom: 0.35rem; font-size: 0.9rem; }
+.sys-label { color: #58a6ff; font-weight: bold; display: inline-block; width: 130px; }
+
+/* Cards & Tree Specs */
+.section-title {
+  font-size: 1.15rem;
+  color: #f0f6fc;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #30363d;
+}
+.readme-text {
+  font-size: 0.94rem;
+  color: #adbac7;
+  margin-bottom: 1rem;
+}
+.project-card {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.project-title { font-size: 1.1rem; color: #58a6ff; font-weight: bold; }
+.badge {
+  background: #1f2937;
+  border: 1px solid #374151;
+  color: #3fb950;
+  font-size: 0.78rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 4px;
+}
+.project-desc { font-size: 0.92rem; color: #adbac7; margin-bottom: 0.85rem; }
+.spec-list { list-style: none; margin-bottom: 1rem; font-size: 0.88rem; }
+.spec-list li { margin-bottom: 0.3rem; color: #8b949e; }
+.spec-list li::before { content: "├─ "; color: #58a6ff; }
+.spec-list li:last-child::before { content: "└─ "; color: #58a6ff; }
+
+.btn {
+  display: inline-block;
+  background: #21262d;
+  border: 1px solid #30363d;
+  color: #58a6ff;
+  text-decoration: none;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.btn:hover { background: #30363d; color: #ffffff; }
+
+/* Interactive Mini-Terminal */
+.mini-shell {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+.shell-output {
+  font-size: 0.88rem;
+  color: #8b949e;
+  margin-bottom: 0.6rem;
+  white-space: pre-wrap;
+}
+.shell-input-row { display: flex; align-items: center; gap: 0.5rem; }
+.shell-input {
+  background: transparent;
+  border: none;
+  color: #f0f6fc;
+  font-family: inherit;
+  font-size: 0.9rem;
+  width: 100%;
+  outline: none;
+}
+
+/* Status Footer Bar */
+.status-bar {
+  background: #0d1117;
+  border-top: 1px solid #30363d;
+  padding: 0.45rem 1rem;
+  font-size: 0.8rem;
+  color: #8b949e;
+  display: flex;
+  justify-content: space-between;
+}
