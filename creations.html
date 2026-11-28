@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>cocaptincrazy@os: ~/creations</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="os-window">
+    <div class="title-bar">
+      <div class="window-dots">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="window-title">bash — cocaptincrazy@dev-os: ~/creations</div>
+      <div>v1.0.4</div>
+    </div>
+
+    <nav class="nav-bar">
+      <a href="index.html" class="nav-tab">~/home</a>
+      <a href="creations.html" class="nav-tab active">~/creations</a>
+      <a href="skills.html" class="nav-tab">~/skills</a>
+      <a href="contact.html" class="nav-tab">~/contact</a>
+    </nav>
+
+    <main class="page-content">
+      <div class="cmd-line"><span class="user">cocaptincrazy@os</span>:<span class="path">~/creations</span>$ <span class="cmd">ls -la ./systems</span></div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-title">01_Server_Shop_And_Economy.lua</span>
+          <span class="badge">ANTI-CHEAT</span>
+        </div>
+        <p class="project-desc">A secure item shop and cash system built so exploiters can't buy items for free or duplicate tools.</p>
+        <ul class="spec-list">
+          <li><strong>Server Checks:</strong> Prices, item limits, and tool giving all run safely on the server.</li>
+          <li><strong>Live UI Updates:</strong> Shows how many items you own and updates right away when you buy something.</li>
+          <li><strong>Easy to Edit:</strong> Add new items, prices, and limits in one simple settings script.</li>
+        </ul>
+        <a href="creations-1.mp4" target="_blank" class="btn">▶ Watch System Demo</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-title">02_Queue_And_Round_System.lua</span>
+          <span class="badge">MULTIPLAYER_LOOP</span>
+        </div>
+        <p class="project-desc">A lobby pad and round system that groups players together, teleports them into a match, and resets the map.</p>
+        <ul class="spec-list">
+          <li><strong>Queue Pads:</strong> Detects players standing on pads, counts down on a screen above it, and cancels if they step off.</li>
+          <li><strong>Full Match Cycle:</strong> Runs the Lobby, Active Round, Reward, and Cleanup steps automatically.</li>
+          <li><strong>Smooth Top HUD:</strong> Shows live round timers and status updates with smooth bar animations.</li>
+        </ul>
+        <a href="creations-2.mp4" target="_blank" class="btn">▶ Watch System Demo</a>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-title">03_Custom_Weapon_And_Hitbox.lua</span>
+          <span class="badge">COMBAT_SYSTEM</span>
+        </div>
+        <p class="project-desc">A responsive gun and hit detection system with instant visual effects and server-checked damage.</p>
+        <ul class="spec-list">
+          <li><strong>Safe Hit Checks:</strong> The server verifies fire rate, player distance, and headshots so exploiters can't spam shots.</li>
+          <li><strong>Clean Feedback:</strong> Includes laser beams, a moving crosshair, X hitmarkers, and floating damage numbers.</li>
+        </ul>
+        <a href="creations-3.mp4" target="_blank" class="btn">▶ Watch System Demo</a>
+      </div>
+    </main>
+
+    <div class="status-bar">
+      <span>MODE: NORMAL | UTF-8</span>
+      <span>DIR: ~/creations</span>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
